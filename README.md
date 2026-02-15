@@ -65,3 +65,4 @@ O projeto consome a API pública do [Gutendex](https://gutendex.com/), que dispo
 - O projeto evita salvar livros ou autores duplicados
 - Foi desenvolvido como projeto de estudo
 
+# Challenge---LiterAlura
